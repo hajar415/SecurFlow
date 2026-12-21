@@ -1,14 +1,14 @@
 {
   "decision_metadata": {
-    "timestamp": "2026-12-20T07:45:51.462426Z",
+    "timestamp": "2026-12-21T08:33:46.109418Z",
     "engine_version": "1.0.0",
     "config_used": {
       "high_context_components": [
         "mongoose",
-        "sqlalchemy",
-        "typeorm",
         "sequelize",
-        "psycopg2"
+        "psycopg2",
+        "typeorm",
+        "sqlalchemy"
       ],
       "block_threshold": 7.0,
       "alert_threshold": 4.0,
@@ -17,8 +17,8 @@
     "total_processed": 110,
     "decisions": {
       "BLOQUER": 11,
-      "ALERTER": 65,
-      "PASSER": 34
+      "ALERTER": 64,
+      "PASSER": 35
     },
     "average_srp": 5.0
   },
@@ -31,7 +31,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2023-4863. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:17.349242Z"
+      "timestamp": "2026-12-21T08:33:26.011728Z"
     },
     {
       "cve_id": "CVE-2022-34265",
@@ -41,7 +41,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2022-34265. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:37.562524Z"
+      "timestamp": "2026-12-21T08:33:37.373389Z"
     },
     {
       "cve_id": "CVE-2021-35042",
@@ -51,7 +51,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2021-35042. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:36.825878Z"
+      "timestamp": "2026-12-21T08:33:36.787777Z"
     },
     {
       "cve_id": "CVE-2023-24580",
@@ -61,7 +61,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2023-24580. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:41.257114Z"
+      "timestamp": "2026-12-21T08:33:39.451475Z"
     },
     {
       "cve_id": "CVE-2023-0286",
@@ -71,7 +71,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2023-0286. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:33.647690Z"
+      "timestamp": "2026-12-21T08:33:34.929196Z"
     },
     {
       "cve_id": "CVE-2025-64459",
@@ -81,7 +81,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2025-64459. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:38.043708Z"
+      "timestamp": "2026-12-21T08:33:37.752047Z"
     },
     {
       "cve_id": "CVE-2022-23833",
@@ -91,7 +91,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2022-23833. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:39.750336Z"
+      "timestamp": "2026-12-21T08:33:38.759674Z"
     },
     {
       "cve_id": "CVE-2022-28346",
@@ -101,7 +101,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2022-28346. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:37.091522Z"
+      "timestamp": "2026-12-21T08:33:36.986029Z"
     },
     {
       "cve_id": "CVE-2023-23969",
@@ -111,7 +111,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2023-23969. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:40.808945Z"
+      "timestamp": "2026-12-21T08:33:39.285378Z"
     },
     {
       "cve_id": "CVE-2017-18342",
@@ -121,7 +121,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2017-18342. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour PyYAML vinconnue.",
-      "timestamp": "2026-12-20T07:45:32.945973Z"
+      "timestamp": "2026-12-21T08:33:34.566113Z"
     },
     {
       "cve_id": "CVE-2020-14343",
@@ -131,7 +131,7 @@
       "decision": "BLOQUER",
       "ai_explanation": "Alerte CTI de niveau BLOQUER pour CVE-2020-14343. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour PyYAML vinconnue.",
-      "timestamp": "2026-12-20T07:45:33.227169Z"
+      "timestamp": "2026-12-21T08:33:34.723695Z"
     },
     {
       "cve_id": "CVE-2022-22817",
@@ -141,7 +141,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2022-22817. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:13.463152Z"
+      "timestamp": "2026-12-21T08:33:23.959581Z"
     },
     {
       "cve_id": "CVE-2026-112393",
@@ -151,7 +151,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112393. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:14.443198Z"
+      "timestamp": "2026-12-21T08:33:24.348332Z"
     },
     {
       "cve_id": "CVE-2026-112403",
@@ -161,7 +161,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112403. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:15.300344Z"
+      "timestamp": "2026-12-21T08:33:24.823091Z"
     },
     {
       "cve_id": "CVE-2026-112900",
@@ -171,7 +171,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112900. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:15.543252Z"
+      "timestamp": "2026-12-21T08:33:24.985396Z"
     },
     {
       "cve_id": "CVE-2022-28347",
@@ -181,7 +181,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2022-28347. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:37.329387Z"
+      "timestamp": "2026-12-21T08:33:37.188195Z"
     },
     {
       "cve_id": "CVE-2025-57833",
@@ -191,7 +191,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2025-57833. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:42.809868Z"
+      "timestamp": "2026-12-21T08:33:40.629046Z"
     },
     {
       "cve_id": "CVE-2026-112398",
@@ -201,7 +201,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112398. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:14.876843Z"
+      "timestamp": "2026-12-21T08:33:24.509459Z"
     },
     {
       "cve_id": "CVE-2026-112902",
@@ -211,7 +211,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112902. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:23.015213Z"
+      "timestamp": "2026-12-21T08:33:28.550922Z"
     },
     {
       "cve_id": "CVE-2026-54058",
@@ -221,7 +221,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-54058. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:23.595972Z"
+      "timestamp": "2026-12-21T08:33:28.905290Z"
     },
     {
       "cve_id": "CVE-2023-46695",
@@ -231,7 +231,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2023-46695. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:42.201686Z"
+      "timestamp": "2026-12-21T08:33:40.237066Z"
     },
     {
       "cve_id": "CVE-2026-15307",
@@ -241,7 +241,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-15307. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:43.588512Z"
+      "timestamp": "2026-12-21T08:33:41.035856Z"
     },
     {
       "cve_id": "CVE-2023-50447",
@@ -251,7 +251,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2023-50447. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:13.903084Z"
+      "timestamp": "2026-12-21T08:33:24.139508Z"
     },
     {
       "cve_id": "CVE-2026-112404",
@@ -261,7 +261,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112404. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:20.407392Z"
+      "timestamp": "2026-12-21T08:33:27.382275Z"
     },
     {
       "cve_id": "CVE-2026-59197",
@@ -271,7 +271,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-59197. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:25.551836Z"
+      "timestamp": "2026-12-21T08:33:29.898384Z"
     },
     {
       "cve_id": "CVE-2026-96644",
@@ -281,7 +281,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-96644. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:28.274547Z"
+      "timestamp": "2026-12-21T08:33:31.443905Z"
     },
     {
       "cve_id": "CVE-2026-112394",
@@ -291,7 +291,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112394. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:28.949190Z"
+      "timestamp": "2026-12-21T08:33:31.849590Z"
     },
     {
       "cve_id": "CVE-2026-112395",
@@ -301,7 +301,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112395. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:29.362207Z"
+      "timestamp": "2026-12-21T08:33:32.059905Z"
     },
     {
       "cve_id": "CVE-2025-64458",
@@ -311,7 +311,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2025-64458. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:43.291217Z"
+      "timestamp": "2026-12-21T08:33:40.826230Z"
     },
     {
       "cve_id": "CVE-2026-112390",
@@ -321,7 +321,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112390. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:18.237523Z"
+      "timestamp": "2026-12-21T08:33:26.369946Z"
     },
     {
       "cve_id": "CVE-2026-112392",
@@ -331,7 +331,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112392. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:18.661387Z"
+      "timestamp": "2026-12-21T08:33:26.567371Z"
     },
     {
       "cve_id": "CVE-2026-112397",
@@ -341,17 +341,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112397. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:18.973825Z"
-    },
-    {
-      "cve_id": "CVE-2026-112399",
-      "package": "Pillow",
-      "version": "inconnue",
-      "srp_score": 6.0,
-      "decision": "ALERTER",
-      "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112399. (Erreur API IA).",
-      "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:19.449163Z"
+      "timestamp": "2026-12-21T08:33:26.780212Z"
     },
     {
       "cve_id": "CVE-2026-112402",
@@ -361,7 +351,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112402. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:19.926040Z"
+      "timestamp": "2026-12-21T08:33:27.178822Z"
     },
     {
       "cve_id": "CVE-2026-112406",
@@ -371,7 +361,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112406. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:20.899168Z"
+      "timestamp": "2026-12-21T08:33:27.551444Z"
     },
     {
       "cve_id": "CVE-2026-112892",
@@ -381,7 +371,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112892. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:21.205385Z"
+      "timestamp": "2026-12-21T08:33:27.753458Z"
     },
     {
       "cve_id": "CVE-2026-112894",
@@ -391,7 +381,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112894. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:21.626776Z"
+      "timestamp": "2026-12-21T08:33:27.911138Z"
     },
     {
       "cve_id": "CVE-2026-112895",
@@ -401,7 +391,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112895. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:21.999736Z"
+      "timestamp": "2026-12-21T08:33:28.079236Z"
     },
     {
       "cve_id": "CVE-2026-59199",
@@ -411,7 +401,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-59199. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:25.784364Z"
+      "timestamp": "2026-12-21T08:33:30.112444Z"
     },
     {
       "cve_id": "CVE-2026-59200",
@@ -421,7 +411,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-59200. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:26.192661Z"
+      "timestamp": "2026-12-21T08:33:30.346649Z"
     },
     {
       "cve_id": "CVE-2026-59204",
@@ -431,7 +421,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-59204. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:26.602981Z"
+      "timestamp": "2026-12-21T08:33:30.532759Z"
     },
     {
       "cve_id": "CVE-2026-59205",
@@ -441,7 +431,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-59205. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:27.011814Z"
+      "timestamp": "2026-12-21T08:33:30.731641Z"
     },
     {
       "cve_id": "CVE-2026-96640",
@@ -451,7 +441,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-96640. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:27.574118Z"
+      "timestamp": "2026-12-21T08:33:31.040867Z"
     },
     {
       "cve_id": "CVE-2026-112391",
@@ -461,7 +451,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112391. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:28.692930Z"
+      "timestamp": "2026-12-21T08:33:31.658522Z"
     },
     {
       "cve_id": "CVE-2026-112401",
@@ -471,7 +461,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112401. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:29.641711Z"
+      "timestamp": "2026-12-21T08:33:32.272931Z"
     },
     {
       "cve_id": "CVE-2026-112901",
@@ -481,7 +471,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112901. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:30.456643Z"
+      "timestamp": "2026-12-21T08:33:32.734178Z"
     },
     {
       "cve_id": "CVE-2026-59198",
@@ -491,7 +481,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-59198. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:31.793792Z"
+      "timestamp": "2026-12-21T08:33:33.862130Z"
     },
     {
       "cve_id": "CVE-2023-50782",
@@ -501,7 +491,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2023-50782. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:33.884228Z"
+      "timestamp": "2026-12-21T08:33:35.080435Z"
     },
     {
       "cve_id": "CVE-2024-26130",
@@ -511,7 +501,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2024-26130. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:34.106282Z"
+      "timestamp": "2026-12-21T08:33:35.324613Z"
     },
     {
       "cve_id": "CVE-2023-49083",
@@ -521,7 +511,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2023-49083. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:35.589719Z"
+      "timestamp": "2026-12-21T08:33:36.081424Z"
     },
     {
       "cve_id": "CVE-2023-30861",
@@ -531,7 +521,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2023-30861. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour flask vinconnue.",
-      "timestamp": "2026-12-20T07:45:49.720096Z"
+      "timestamp": "2026-12-21T08:33:45.009921Z"
     },
     {
       "cve_id": "CVE-2026-112896",
@@ -541,7 +531,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112896. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:22.396143Z"
+      "timestamp": "2026-12-21T08:33:28.238828Z"
     },
     {
       "cve_id": "CVE-2026-96637",
@@ -551,7 +541,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-96637. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:27.294627Z"
+      "timestamp": "2026-12-21T08:33:30.882093Z"
     },
     {
       "cve_id": "CVE-2026-96642",
@@ -561,7 +551,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-96642. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:28.008096Z"
+      "timestamp": "2026-12-21T08:33:31.231807Z"
     },
     {
       "cve_id": "CVE-2026-96636",
@@ -571,7 +561,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-96636. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:32.224407Z"
+      "timestamp": "2026-12-21T08:33:34.030095Z"
     },
     {
       "cve_id": "CVE-2026-96641",
@@ -581,7 +571,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-96641. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:32.664287Z"
+      "timestamp": "2026-12-21T08:33:34.386573Z"
     },
     {
       "cve_id": "CVE-2026-26007",
@@ -591,7 +581,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-26007. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:34.478543Z"
+      "timestamp": "2026-12-21T08:33:35.533407Z"
     },
     {
       "cve_id": "CVE-2023-23931",
@@ -601,7 +591,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2023-23931. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:35.316585Z"
+      "timestamp": "2026-12-21T08:33:35.876549Z"
     },
     {
       "cve_id": "CVE-2026-87975",
@@ -611,7 +601,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-87975. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:49.478189Z"
+      "timestamp": "2026-12-21T08:33:44.847729Z"
     },
     {
       "cve_id": "CVE-2026-112897",
@@ -621,7 +611,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112897. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:22.777614Z"
+      "timestamp": "2026-12-21T08:33:28.394272Z"
     },
     {
       "cve_id": "CVE-2021-32052",
@@ -631,7 +621,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2021-32052. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:43.964154Z"
+      "timestamp": "2026-12-21T08:33:41.191670Z"
     },
     {
       "cve_id": "CVE-2022-22818",
@@ -641,7 +631,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2022-22818. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:45.156390Z"
+      "timestamp": "2026-12-21T08:33:42.002750Z"
     },
     {
       "cve_id": "CVE-2024-28219",
@@ -651,7 +641,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2024-28219. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:17.774645Z"
+      "timestamp": "2026-12-21T08:33:26.164631Z"
     },
     {
       "cve_id": "CVE-2024-0727",
@@ -661,7 +651,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2024-0727. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:35.828539Z"
+      "timestamp": "2026-12-21T08:33:36.292994Z"
     },
     {
       "cve_id": "CVE-2024-35195",
@@ -671,7 +661,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2024-35195. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour requests vinconnue.",
-      "timestamp": "2026-12-20T07:45:50.265717Z"
+      "timestamp": "2026-12-21T08:33:45.384454Z"
     },
     {
       "cve_id": "CVE-2026-42308",
@@ -681,7 +671,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-42308. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:31.028888Z"
+      "timestamp": "2026-12-21T08:33:33.129352Z"
     },
     {
       "cve_id": "CVE-2026-42310",
@@ -691,7 +681,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-42310. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:31.299501Z"
+      "timestamp": "2026-12-21T08:33:33.283917Z"
     },
     {
       "cve_id": "CVE-2024-47081",
@@ -701,7 +691,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2024-47081. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour requests vinconnue.",
-      "timestamp": "2026-12-20T07:45:50.520067Z"
+      "timestamp": "2026-12-21T08:33:45.579892Z"
     },
     {
       "cve_id": "CVE-2026-25645",
@@ -711,7 +701,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-25645. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour requests vinconnue.",
-      "timestamp": "2026-12-20T07:45:50.788344Z"
+      "timestamp": "2026-12-21T08:33:45.785091Z"
     },
     {
       "cve_id": "CVE-2026-112899",
@@ -721,7 +711,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-112899. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:30.097415Z"
+      "timestamp": "2026-12-21T08:33:32.494269Z"
     },
     {
       "cve_id": "CVE-2026-114582",
@@ -731,7 +721,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-114582. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:46.828383Z"
+      "timestamp": "2026-12-21T08:33:42.951088Z"
     },
     {
       "cve_id": "CVE-2026-77050",
@@ -741,7 +731,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-77050. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:48.129935Z"
+      "timestamp": "2026-12-21T08:33:43.716720Z"
     },
     {
       "cve_id": "CVE-2026-84429",
@@ -751,7 +741,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-84429. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:48.861237Z"
+      "timestamp": "2026-12-21T08:33:43.873829Z"
     },
     {
       "cve_id": "CVE-2026-87890",
@@ -761,7 +751,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-87890. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:49.175174Z"
+      "timestamp": "2026-12-21T08:33:44.640125Z"
     },
     {
       "cve_id": "CVE-2026-34073",
@@ -771,7 +761,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2026-34073. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:51.461954Z"
+      "timestamp": "2026-12-21T08:33:46.109089Z"
     },
     {
       "cve_id": "CVE-2023-31047",
@@ -781,7 +771,7 @@
       "decision": "ALERTER",
       "ai_explanation": "Alerte CTI de niveau ALERTER pour CVE-2023-31047. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:37.801182Z"
+      "timestamp": "2026-12-21T08:33:37.549990Z"
     },
     {
       "cve_id": "CVE-2022-24303",
@@ -791,7 +781,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2022-24303. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:16.067818Z"
+      "timestamp": "2026-12-21T08:33:25.194834Z"
     },
     {
       "cve_id": "CVE-2022-36359",
@@ -801,7 +791,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2022-36359. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:40.131164Z"
+      "timestamp": "2026-12-21T08:33:38.930609Z"
     },
     {
       "cve_id": "CVE-2021-33571",
@@ -811,7 +801,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2021-33571. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:38.822485Z"
+      "timestamp": "2026-12-21T08:33:38.154267Z"
     },
     {
       "cve_id": "CVE-2021-31542",
@@ -821,7 +811,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2021-31542. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:38.517282Z"
+      "timestamp": "2026-12-21T08:33:37.954558Z"
     },
     {
       "cve_id": "CVE-2021-45115",
@@ -831,7 +821,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2021-45115. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:39.055327Z"
+      "timestamp": "2026-12-21T08:33:38.349490Z"
     },
     {
       "cve_id": "CVE-2021-45116",
@@ -841,7 +831,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2021-45116. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:39.364064Z"
+      "timestamp": "2026-12-21T08:33:38.542439Z"
     },
     {
       "cve_id": "CVE-2022-41323",
@@ -851,7 +841,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2022-41323. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:40.407155Z"
+      "timestamp": "2026-12-21T08:33:39.133302Z"
     },
     {
       "cve_id": "CVE-2023-36053",
@@ -861,7 +851,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2023-36053. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:41.523767Z"
+      "timestamp": "2026-12-21T08:33:39.615371Z"
     },
     {
       "cve_id": "CVE-2024-27351",
@@ -871,7 +861,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2024-27351. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:45.733146Z"
+      "timestamp": "2026-12-21T08:33:42.363584Z"
     },
     {
       "cve_id": "CVE-2022-45198",
@@ -881,7 +871,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2022-45198. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:16.510073Z"
+      "timestamp": "2026-12-21T08:33:25.667973Z"
     },
     {
       "cve_id": "CVE-2023-44271",
@@ -891,7 +881,17 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2023-44271. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:16.925909Z"
+      "timestamp": "2026-12-21T08:33:25.844019Z"
+    },
+    {
+      "cve_id": "CVE-2026-112399",
+      "package": "Pillow",
+      "version": "inconnue",
+      "srp_score": 3.0,
+      "decision": "PASSER",
+      "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-112399. (Erreur API IA).",
+      "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
+      "timestamp": "2026-12-21T08:33:26.959111Z"
     },
     {
       "cve_id": "CVE-2026-128067",
@@ -901,7 +901,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-128067. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:23.290210Z"
+      "timestamp": "2026-12-21T08:33:28.752723Z"
     },
     {
       "cve_id": "CVE-2026-54059",
@@ -911,7 +911,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-54059. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:24.041152Z"
+      "timestamp": "2026-12-21T08:33:29.142171Z"
     },
     {
       "cve_id": "CVE-2026-54060",
@@ -921,7 +921,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-54060. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:24.434222Z"
+      "timestamp": "2026-12-21T08:33:29.331355Z"
     },
     {
       "cve_id": "CVE-2026-55379",
@@ -931,7 +931,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-55379. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:24.714061Z"
+      "timestamp": "2026-12-21T08:33:29.501589Z"
     },
     {
       "cve_id": "CVE-2026-55380",
@@ -941,7 +941,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-55380. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:25.188185Z"
+      "timestamp": "2026-12-21T08:33:29.696643Z"
     },
     {
       "cve_id": "CVE-2026-128066",
@@ -951,7 +951,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-128066. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:30.729345Z"
+      "timestamp": "2026-12-21T08:33:32.916296Z"
     },
     {
       "cve_id": "CVE-2023-43665",
@@ -961,7 +961,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2023-43665. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:41.923927Z"
+      "timestamp": "2026-12-21T08:33:39.788698Z"
     },
     {
       "cve_id": "CVE-2024-24680",
@@ -971,7 +971,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2024-24680. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:42.447691Z"
+      "timestamp": "2026-12-21T08:33:40.416283Z"
     },
     {
       "cve_id": "CVE-2021-44420",
@@ -981,7 +981,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2021-44420. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:44.611607Z"
+      "timestamp": "2026-12-21T08:33:41.597992Z"
     },
     {
       "cve_id": "CVE-2023-41164",
@@ -991,7 +991,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2023-41164. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:45.445685Z"
+      "timestamp": "2026-12-21T08:33:42.164748Z"
     },
     {
       "cve_id": "CVE-2023-32681",
@@ -1001,7 +1001,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2023-32681. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour requests vinconnue.",
-      "timestamp": "2026-12-20T07:45:50.028069Z"
+      "timestamp": "2026-12-21T08:33:45.167676Z"
     },
     {
       "cve_id": "CVE-2021-45452",
@@ -1011,7 +1011,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2021-45452. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:44.850275Z"
+      "timestamp": "2026-12-21T08:33:41.792378Z"
     },
     {
       "cve_id": "CVE-2026-15830",
@@ -1021,7 +1021,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-15830. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:47.230320Z"
+      "timestamp": "2026-12-21T08:33:43.110508Z"
     },
     {
       "cve_id": "CVE-2024-45231",
@@ -1031,7 +1031,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2024-45231. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:46.123558Z"
+      "timestamp": "2026-12-21T08:33:42.569423Z"
     },
     {
       "cve_id": "CVE-2025-48432",
@@ -1041,7 +1041,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2025-48432. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:46.538322Z"
+      "timestamp": "2026-12-21T08:33:42.793669Z"
     },
     {
       "cve_id": "CVE-2021-33203",
@@ -1051,7 +1051,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2021-33203. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:44.341653Z"
+      "timestamp": "2026-12-21T08:33:41.442151Z"
     },
     {
       "cve_id": "CVE-2026-53877",
@@ -1061,7 +1061,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-53877. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:47.464204Z"
+      "timestamp": "2026-12-21T08:33:43.287928Z"
     },
     {
       "cve_id": "CVE-2026-55798",
@@ -1071,7 +1071,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-55798. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour Pillow vinconnue.",
-      "timestamp": "2026-12-20T07:45:31.556885Z"
+      "timestamp": "2026-12-21T08:33:33.496477Z"
     },
     {
       "cve_id": "CVE-2026-53878",
@@ -1081,7 +1081,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-53878. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour django vinconnue.",
-      "timestamp": "2026-12-20T07:45:47.716699Z"
+      "timestamp": "2026-12-21T08:33:43.503075Z"
     },
     {
       "cve_id": "GHSA-537c-gmf6-5ccf",
@@ -1091,7 +1091,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour GHSA-537c-gmf6-5ccf. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:34.915739Z"
+      "timestamp": "2026-12-21T08:33:35.732827Z"
     },
     {
       "cve_id": "GHSA-39hc-v87j-747x",
@@ -1101,7 +1101,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour GHSA-39hc-v87j-747x. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:36.095785Z"
+      "timestamp": "2026-12-21T08:33:36.446004Z"
     },
     {
       "cve_id": "GHSA-h4gh-qq45-vh27",
@@ -1111,7 +1111,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour GHSA-h4gh-qq45-vh27. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:36.530676Z"
+      "timestamp": "2026-12-21T08:33:36.601716Z"
     },
     {
       "cve_id": "CVE-2026-69248",
@@ -1121,7 +1121,7 @@
       "decision": "PASSER",
       "ai_explanation": "Alerte CTI de niveau PASSER pour CVE-2026-69248. (Erreur API IA).",
       "ai_fix": "Vérifiez les correctifs de sécurité pour cryptography vinconnue.",
-      "timestamp": "2026-12-20T07:45:51.059592Z"
+      "timestamp": "2026-12-21T08:33:45.955858Z"
     }
   ]
 }
